@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Ganan los favoritos? Mundial 2026 en datos</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body><header class="hero"><div><h1>¿Ganan los favoritos?</h1><p>El Mundial 2026 contado con datos: 48 selecciones, 104 partidos y una final entre dos de las cuatro primeras del ranking.</p></div><div class="mq" aria-hidden="true"><div id="mq"></div></div></header>
+<main><div class="final rv"><div class="big">España 1–0 Argentina</div><span>La final, en la prórroga. Eran dos de las cuatro primeras del ranking FIFA.</span></div>
+<h2>Favoritismo contra resultado</h2>
+<p id="lead"></p>
+<div class="seg" role="group" aria-label="Medida de favoritismo"><button id="bE" aria-pressed="true">Puntuación ELO</button><button id="bV" aria-pressed="false">Valor de la plantilla</button></div>
+<svg id="sc" viewBox="0 0 360 380" role="img" aria-label="Gráfico: cada punto es una selección; hasta dónde llegó según su favoritismo"></svg>
+<div class="info" id="info" aria-live="polite"></div>
+<p class="mu">Toca un punto para ver la selección. La línea blanca es la tendencia: los puntos por encima de ella rindieron mejor de lo esperado.</p>
+
+<h2>Las sorpresas</h2><p class="mu">Comparamos el puesto de favoritismo con el puesto final (fase alcanzada y, si empatan, diferencia de goles). Si el favorito cumplió, no es sorpresa.</p>
+<div class="sur"><div><h3>Llegaron más lejos de lo esperado</h3><div id="up"></div></div><div><h3>Se quedaron cortas</h3><div id="dn"></div></div></div>
+
+<h2>Pronóstico: ¿quién gana?</h2>
+<p>Con solo el ELO se calcula el porcentaje que le corresponde a cada equipo (el empate cuenta como medio triunfo). En el torneo real, el de mayor ELO ganó <b>70 de 104</b> partidos (67 %).</p>
+<div class="fc rv"><div class="cmp"><select id="pa" aria-label="Equipo A"></select><select id="pb" aria-label="Equipo B"></select></div><div class="pb" id="pbar"></div><p class="mu" id="ptx"></p></div>
+<h2>¿Acertaron los datos?</h2>
+<p>Predicción simple: gana el equipo con más ELO. En 104 partidos, el favorito <b>ganó 70, empató 24 y perdió solo 10</b>. De esos 24 empates, 4 fueron de eliminatoria y se decidieron en penales: <b>ganó el equipo con menos ELO los cuatro</b> (en dos, la diferencia era de solo 60 puntos). Son pocos casos para concluir nada, pero llaman la atención. Lo que el modelo no anticipa son los empates (23 % de los partidos).</p>
+<div class="stats"><div class="stat rv"><div class="n" data-t="64" data-s=" %">0</div><span>de los favoritos ganó en grupos (72 partidos)</span></div><div class="stat rv"><div class="n" data-t="75" data-s=" %">0</div><span>ganó en eliminatorias, sin contar penales (32 partidos)</span></div></div>
+<h2>¿Y las probabilidades?</h2><p>Un buen modelo no solo acierta: cuando dice 70 %, el equipo debe sumar cerca del 70 % de los puntos posibles. Compáralo aquí.</p>
+<div class="fc rv" id="cal"></div>
+<h2>Cuando el favorito no ganó</h2><p id="mt"></p>
+<div class="seg" role="group" aria-label="Filtrar fallos"><button data-k="0" aria-pressed="true">Todos (34)</button><button data-k="1" aria-pressed="false">Derrotas (10)</button><button data-k="2" aria-pressed="false">Penales (4)</button><button data-k="3" aria-pressed="false">Empates (20)</button></div>
+<div class="car" id="car"></div><div class="nv"><button id="pv" aria-label="Anterior">‹</button><button id="nx" aria-label="Siguiente">›</button></div>
+<h2>Compara dos selecciones</h2>
+<div class="cmp"><select id="a" aria-label="Primera selección"></select><select id="b" aria-label="Segunda selección"></select></div>
+<div id="cmp"></div>
+
+<footer><p><b>Fuente.</b> FIFA World Cup 2026 Dataset (mominullptr, licencia CC0), con resultados de FIFA.com y Wikipedia. Lo hizo un solo autor, así que conviene contrastar cifras sueltas.</p>
+<p><b>Ojo con el valor de plantilla.</b> Solo las estrellas tienen valor real de Transfermarkt; el resto de cada plantilla es una estimación calibrada según el ranking del equipo. Por eso el ELO es la medida más fiable de favoritismo.</p><p><b>Cómo leer los porcentajes.</b> El ELO da un porcentaje que cuenta el empate como medio triunfo, no como probabilidad de ganar. Los ELO del dataset son valores redondeados de una sola fecha y no incluyen la ventaja de ser anfitrión (EE. UU., México, Canadá). La final, las semifinales y los totales (104 partidos, 308 goles) coinciden con fuentes externas; el resto de partidos no se contrastó uno a uno.</p></footer>
+</main>
+<script src="data/datos.js"></script>
+<script src="js/app.js"></script></body></html>
