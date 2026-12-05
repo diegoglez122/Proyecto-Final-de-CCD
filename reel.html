@@ -1,26 +1,28 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Reel: ¿en qué minuto se marcan más goles?</title>
+<title>Reel: ¿se puede predecir el próximo gol?</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/reel.css"></head><body><div class="wrap">
-<div class="stage" role="region" aria-label="Reel animado de 28 segundos">
+<link rel="stylesheet" href="css/reel.css">
+</head><body><div class="wrap">
+<div class="stage" role="region" aria-label="Reel animado de 25 segundos">
 <svg class="pitch" viewBox="0 0 100 178" preserveAspectRatio="none" aria-hidden="true"><rect x="6" y="8" width="88" height="162"/><line x1="6" y1="89" x2="94" y2="89"/><circle cx="50" cy="89" r="15"/><rect x="26" y="8" width="48" height="22"/><rect x="26" y="148" width="48" height="22"/></svg>
-<div class="prog"><i id="pg"></i></div><div class="top"><span class="live">● DATA</span><span>MUNDIAL 2026</span><span class="dots" id="dots"><i></i><i></i><i></i><i></i><i></i></span></div>
-<section class="sc" data-a="0" data-b="4"><h1 class="big"><span class="w" style="--i:0">¿En</span><span class="w" style="--i:1">qué</span><span class="w" style="--i:2">minuto</span><span class="w" style="--i:3">se</span><span class="w" style="--i:4">marcan</span><span class="w" style="--i:5">más</span><span class="w" style="--i:6">goles?</span></h1>
-<div class="tag">COMENTA A, B O C 👇</div>
-<div class="opt it" data-t=".7"><b>A</b>Primeros minutos</div><div class="opt it" data-t="1.2"><b>B</b>Antes del descanso</div><div class="opt it" data-t="1.7"><b>C</b>Final del partido</div><div class="ball" aria-hidden="true">⚽</div></section>
-<section class="sc" data-a="4" data-b="15"><div class="tag">GOLES DEL MUNDIAL</div>
-<div class="tot"><b id="tot">0</b><span>goles contados</span></div>
-<div class="ch" id="ch" role="img" aria-label="Goles por tramo de 15 minutos; el tramo 76 a 90 tuvo 78"></div>
-<div class="row it" data-t="11"><svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40" stroke="rgba(255,255,255,.18)"/><circle id="rg" cx="50" cy="50" r="40" stroke="#ffd21f" stroke-dasharray="251.3" stroke-dashoffset="251.3" stroke-linecap="round"/><text x="50" y="58" id="pc">0 %</text></svg><div class="num"><span id="n78">0</span> de 308<small>goles, del 76 al 90</small></div></div>
-<p class="sm">Fuente: FIFA World Cup 2026 Dataset. El minuto 90 incluye el tiempo añadido.</p></section>
-<section class="sc" data-a="15" data-b="18"><div class="bigC">C</div><div class="ok it" data-t="15.6"><small>FINAL DEL PARTIDO</small>¿Dijiste C? 🎯 Acertaste</div></section>
-<section class="sc" data-a="18" data-b="22.5"><div class="tag">LA GRAN PREGUNTA</div><h2 class="big" style="font-size:2.6em"><span class="w" style="--i:0">¿Y</span><span class="w" style="--i:1">un</span><span class="w" style="--i:2">modelo</span><span class="w" style="--i:3">puede</span><span class="w" style="--i:4">predecir</span><span class="w" style="--i:5">al</span><span class="w" style="--i:6">campeón?</span></h2>
-<div class="pill it" data-t="19.8">Lo probamos</div><div class="fail it" data-t="21">A veces falló</div></section>
-<section class="sc" data-a="22.5" data-b="29"><div class="tag">LA RESPUESTA</div><h2 class="big" style="font-size:2.6em"><span class="w" style="--i:0">Está</span><span class="w" style="--i:1">en</span><span class="w" style="--i:2">la</span><span class="w" style="--i:3">web</span></h2>
-<div class="arrow" aria-hidden="true">↑</div><div class="pill it" data-t="23.5">🔗 Link en mi perfil</div><div class="pill f it" data-t="25">＋ Sígueme</div></section>
+<div class="prog"><i id="pg"></i></div><div class="top"><span class="live">● DATA</span><span>MUNDIAL 2026</span><span class="dots" id="dots"><i></i><i></i><i></i><i></i></span></div>
+<section class="sc" data-a="0" data-b="3.5"><div class="tag">TE APUESTO QUE…</div><h1 class="big" style="font-size:2.6em"><span class="w" style="--i:0">Puedo</span><span class="w" style="--i:1">predecir</span><span class="w" style="--i:2">el</span><span class="w" style="--i:3">próximo</span><span class="w" style="--i:4">gol</span></h1>
+<div class="clk it" data-t=".4"><span>MIN</span><b id="clk">00</b>'</div><div class="golt it" data-t="3.1">⚽ ¡Gol!</div></section>
+<section class="sc" data-a="3.5" data-b="13"><div class="tag" id="tg">PASO 1 · LOS DATOS</div>
+<h2 class="big" id="ttl" style="font-size:1.6em">308 goles, minuto a minuto</h2>
+<div class="tot" id="tot"></div>
+<div class="chw"><div class="ch" id="ch" role="img" aria-label="Goles por tramo de 15 minutos y su probabilidad"></div><div class="stamp it" data-t="10">Predicción →<br>76–90</div></div>
+<p class="sm">Datos: FIFA World Cup 2026 Dataset, de mominullptr (CC0). El minuto 90 incluye el tiempo añadido.</p></section>
+<section class="sc" data-a="13" data-b="18.5"><div class="tag">LA GRAN PREGUNTA</div><h2 class="big" style="font-size:2.8em"><span class="w" style="--i:0">Eso</span><span class="w" style="--i:1">fue</span><span class="w" style="--i:2">fácil</span></h2>
+<h2 class="big it" data-t="14.6" style="font-size:2.3em;color:#ffd21f">¿Y predecir al campeón?</h2><div class="bot it" data-t="16.2">🤖 Modelo ELO · Arpad Elo</div></section>
+<section class="sc" data-a="18.5" data-b="26"><div class="tag">EL MODELO TE ESPERA</div><h2 class="big" style="font-size:2.8em"><span class="w" style="--i:0">¿Cómo</span><span class="w" style="--i:1">le</span><span class="w" style="--i:2">fue?</span></h2>
+<p class="it" data-t="19.8" style="font-size:1.25em;margin:0;font-family:system-ui,sans-serif;font-weight:700">Conoce el modelo en la web.</p>
+<div class="arrow" aria-hidden="true">↑</div><div class="pill it" data-t="21">🔗 Link en mi perfil</div><div class="pill f it" data-t="22.5">＋ Sígueme</div>
+<p class="sm" style="bottom:17.5%">Modelo: sistema ELO, creado por Arpad Elo · Datos: mominullptr</p></section>
 <div class="wp" id="wp"></div><div class="cap" id="cap"></div></div>
 <div class="ctl"><button id="pp">⏸ Pausar</button><button id="rs">↻ Reiniciar</button></div></div>
 <script src="data/reel_datos.js"></script>
-<script src="js/reel.js"></script></body></html>
+<script src="js/reel.js"></script>
+</body></html>

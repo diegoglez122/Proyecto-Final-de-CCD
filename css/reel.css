@@ -26,7 +26,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 .bw.hl .bar{background:var(--y);box-shadow:0 0 1.6em rgba(255,210,31,.85)}.v{position:absolute;top:-1.3em;left:0;right:0;text-align:center;font-size:.7em;font-weight:800}.lb{font-size:.58em;margin-top:.3em;white-space:nowrap;opacity:.85}
 .row{display:flex;align-items:center;gap:.8em}.ring{width:4.2em;height:4.2em;flex:none}.ring circle{fill:none;stroke-width:9;transform:rotate(-90deg);transform-origin:50% 50%}
 .ring text{fill:#fff;font:800 24px "Barlow Condensed",sans-serif;text-anchor:middle}.num{font-weight:800;font-size:1.9em;line-height:.95;color:var(--y);text-transform:uppercase}.num small{display:block;font-size:.5em;color:#fff}
-.sm{position:absolute;bottom:19%;left:7%;right:7%;font-size:.6em;opacity:.75;margin:0;font-family:system-ui,sans-serif}
+.sm{position:absolute;bottom:20%;left:7%;right:7%;font-size:.66em;opacity:.75;margin:0;font-family:system-ui,sans-serif}
 .bigC{align-self:center;font-weight:800;font-size:7.5em;line-height:1;background:var(--y);color:#07140d;width:1.05em;height:1.05em;display:grid;place-items:center;border-radius:.1em}.sc.on .bigC{animation:slam .5s cubic-bezier(.2,1.6,.4,1) both}@keyframes slam{from{transform:scale(2.4) rotate(-14deg);opacity:0}to{transform:rotate(-5deg)}}
 .ok{margin-top:.8em;align-self:center;text-align:center;font-weight:800;font-size:2.1em;text-transform:uppercase;line-height:1}.ok small{display:block;font-size:.55em;color:var(--y);letter-spacing:.15em}
 .fail{align-self:flex-start;background:#d6362f;font-weight:800;font-size:1.7em;text-transform:uppercase;padding:.15em .6em;transform:rotate(-3deg)}
@@ -38,3 +38,10 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 .ctl{display:flex;gap:8px}.ctl button{padding:10px 16px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:8px;font:inherit;font-size:14px}
 button:focus-visible{outline:3px solid #ffd21f;outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.sc.on .w,.sc.on .bigC,.ball,.arrow,.pill.f{animation:none}.it,.bar,.ch{transition:none}}
+.big.it{transform:skewX(-6deg) translateX(-1.5em)}.big.it.in{transform:skewX(-6deg)}
+.chw{position:relative}.stamp{position:absolute;left:0;top:.1em;background:var(--y);color:#07140d;font-weight:800;font-size:1.05em;line-height:1;padding:.25em .5em;border-radius:.25em;text-transform:uppercase;z-index:2}
+.stamp.it{transform:rotate(-6deg) scale(.4)}.stamp.in{transform:rotate(-6deg)}
+.bot{align-self:flex-start;background:rgba(255,255,255,.1);border:2px solid var(--y);border-radius:.6em;padding:.3em .8em;font-weight:800;font-size:1.3em;text-transform:uppercase}
+.chw{margin-top:1.7em}.stamp{top:-2.1em}.tot b{white-space:nowrap}
+.clk{align-self:flex-start;display:flex;align-items:baseline;gap:.3em;background:rgba(0,0,0,.45);border:2px solid var(--y);border-radius:.5em;padding:.1em .6em;font-weight:800;font-size:1.1em}.clk span{letter-spacing:.2em;color:var(--y)}.clk b{font-size:3em;line-height:1;min-width:1.3em;text-align:right}
+.golt{align-self:flex-start;background:var(--y);color:#07140d;font-weight:800;font-size:1.9em;padding:.05em .6em;border-radius:.3em;transform:rotate(-3deg)}.golt.it{transform:rotate(-3deg) scale(.5)}.golt.in{transform:rotate(-3deg)}

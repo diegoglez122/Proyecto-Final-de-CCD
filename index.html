@@ -3,8 +3,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>¿Ganan los favoritos? Mundial 2026 en datos</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css"></head><body><header class="hero"><div><h1>¿Ganan los favoritos?</h1><p>El Mundial 2026 contado con datos: 48 selecciones, 104 partidos y una final entre dos de las cuatro primeras del ranking.</p></div><div class="mq" aria-hidden="true"><div id="mq"></div></div></header>
-<main><div class="final rv"><div class="big">España 1–0 Argentina</div><span>La final, en la prórroga. Eran dos de las cuatro primeras del ranking FIFA.</span></div>
+<link rel="stylesheet" href="css/style.css"></head><body><header class="hero"><div><h1>¿Ganan los favoritos?</h1><p>Evaluamos un modelo de pronóstico simple con un dataset abierto del Mundial 2026: qué tan bien acierta, qué tan fiables son sus probabilidades y dónde falla.</p></div><div class="mq" aria-hidden="true"><div id="mq"></div></div></header>
+<main><div class="final rv"><div class="big">Ficha de datos</div><span>Fuente: FIFA World Cup 2026 Dataset · 104 partidos y 48 selecciones · Variable: ELO previo · Métricas: exactitud, calibración y error de Brier.</span></div>
 <h2>Favoritismo contra resultado</h2>
 <p id="lead"></p>
 <div class="seg" role="group" aria-label="Medida de favoritismo"><button id="bE" aria-pressed="true">Puntuación ELO</button><button id="bV" aria-pressed="false">Valor de la plantilla</button></div>
@@ -26,12 +26,12 @@
 <h2>Cuando el favorito no ganó</h2><p id="mt"></p>
 <div class="seg" role="group" aria-label="Filtrar fallos"><button data-k="0" aria-pressed="true">Todos (34)</button><button data-k="1" aria-pressed="false">Derrotas (10)</button><button data-k="2" aria-pressed="false">Penales (4)</button><button data-k="3" aria-pressed="false">Empates (20)</button></div>
 <div class="car" id="car"></div><div class="nv"><button id="pv" aria-label="Anterior">‹</button><button id="nx" aria-label="Siguiente">›</button></div>
-<h2>Compara dos selecciones</h2>
+<h2>Cómo se hizo</h2><ol style="padding-left:1.2em;max-width:62ch"><li><b>Datos.</b> FIFA World Cup 2026 Dataset (mominullptr, CC0).</li><li><b>Validación.</b> La final, las semifinales y el total de partidos se contrastaron con fuentes externas.</li><li><b>Modelo.</b> Probabilidad = 1 ÷ (1 + 10^(−diferencia de ELO ÷ 400)). Un solo dato por equipo.</li><li><b>Evaluación.</b> Exactitud (70 de 104), calibración por tramos y error de Brier (empate = 0,5): 0,10, frente a 0,19 de un pronóstico 50–50 y 0,11 si solo se usara quién es el favorito. La diferencia de ELO aporta poco más allá del orden.</li><li><b>Límites.</b> Muestras pequeñas, ELO redondeado y sin ventaja de anfitrión.</li></ol><h2>Explora los datos de cada selección</h2>
 <div class="cmp"><select id="a" aria-label="Primera selección"></select><select id="b" aria-label="Segunda selección"></select></div>
 <div id="cmp"></div>
 
-<footer><p><b>Fuente.</b> FIFA World Cup 2026 Dataset (mominullptr, licencia CC0), con resultados de FIFA.com y Wikipedia. Lo hizo un solo autor, así que conviene contrastar cifras sueltas.</p>
-<p><b>Ojo con el valor de plantilla.</b> Solo las estrellas tienen valor real de Transfermarkt; el resto de cada plantilla es una estimación calibrada según el ranking del equipo. Por eso el ELO es la medida más fiable de favoritismo.</p><p><b>Cómo leer los porcentajes.</b> El ELO da un porcentaje que cuenta el empate como medio triunfo, no como probabilidad de ganar. Los ELO del dataset son valores redondeados de una sola fecha y no incluyen la ventaja de ser anfitrión (EE. UU., México, Canadá). La final, las semifinales y los totales (104 partidos, 308 goles) coinciden con fuentes externas; el resto de partidos no se contrastó uno a uno.</p></footer>
+<h2>Parte de un proyecto transmedia</h2><p>Esta web es el centro del proyecto: aquí está el análisis completo del modelo. El <a href="reel.html" style="color:inherit">reel</a> muestra cómo se predice con datos, y el pódcast (próximamente) explica qué mide realmente un dato.</p><footer><p><b>Fuente.</b> FIFA World Cup 2026 Dataset (mominullptr, licencia CC0), con resultados de FIFA.com y Wikipedia. Lo hizo un solo autor, así que conviene contrastar cifras sueltas.</p>
+<p><b>Ojo con el valor de plantilla.</b> Solo las estrellas tienen valor real de Transfermarkt; el resto de cada plantilla es una estimación calibrada según el ranking del equipo. Por eso el ELO es la medida más fiable de favoritismo.</p><p><b>Cómo leer los porcentajes.</b> El sistema ELO fue creado por Arpad Elo; aquí se aplica con las puntuaciones que trae el dataset. El ELO da un porcentaje que cuenta el empate como medio triunfo, no como probabilidad de ganar. Los ELO del dataset son valores redondeados de una sola fecha y no incluyen la ventaja de ser anfitrión (EE. UU., México, Canadá). La final, las semifinales y el total de partidos coinciden con fuentes externas; el resto de partidos no se contrastó uno a uno.</p></footer>
 </main>
 <script src="data/datos.js"></script>
 <script src="js/app.js"></script></body></html>
