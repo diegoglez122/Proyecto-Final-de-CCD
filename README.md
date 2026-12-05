@@ -43,5 +43,8 @@ Modelo de pronóstico: sistema de puntuación ELO, creado por Arpad Elo; aquí s
 - El porcentaje del ELO cuenta el empate como medio triunfo, no como probabilidad de ganar.
 - El minuto 90 del dataset incluye los goles del tiempo añadido.
 
+#Para entra al podcast solo toca este enlace:
+https://youtu.be/b1v6wZhSeGc?si=hW11GCDnsVXQK0hk
+
 ## Autoría
 Autor: diegoglez122 · Asignatura: Comunicación en Ciencia de Datos
